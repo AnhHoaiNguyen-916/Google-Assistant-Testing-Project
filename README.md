@@ -55,6 +55,22 @@ Install the Appium server and the UiAutomator2 driver for Android.
 ```bash
 npm install -g appium
 ```
+Then, in Appium Inspector, write this JSON for constructing Appium Server with this UI debugger
+
+```bash
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:deviceName": "Android Emulator",
+  "appium:appPackage": "com.google.android.googlequicksearchbox",
+  "appium:appActivity": "com.google.android.googlequicksearchbox.SearchActivity",
+  "appium:noReset": true,
+  "appium:ensureWebviewsHavePages": true,
+  "appium:nativeWebScreenshot": true,
+  "appium:newCommandTimeout": 3600,
+  "appium:connectHardwareKeyboard": true
+}
+```
 
 **#2. Install the Android Driver**
 
