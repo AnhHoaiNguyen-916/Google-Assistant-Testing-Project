@@ -1,0 +1,6 @@
+TestID,Command,ExpectedKeyword
+TC001_Lamp,Turn on the living room light,lights
+TC002_Telecom,Call 123456789,123456789
+TC003_Music,Sing a song,song
+TC004_Message,Send message to Alex saying that he has Christmas gift,message
+TC002_Telecom,Call Alex,calling
