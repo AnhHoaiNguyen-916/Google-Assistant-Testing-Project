@@ -1,6 +1,81 @@
 TestID,Command,ExpectedKeyword
-TC001_Lamp,Turn on the living room light,lights
+TC001_Telecom,Call Alice,Alice
 TC002_Telecom,Call 123456789,123456789
-TC003_Music,Sing a song,song
-TC004_Message,Send message to Alex saying that he has Christmas gift,message
-TC002_Telecom,Call Alex,calling
+TC003_Telecom,Call Mom on mobile,Mom
+TC004_Telecom,Call Dad at home,Dad
+TC005_Telecom,Call Alex using bluetooth microphone,Alex
+TC006_Telecom,Call 4081234567,4081234567
+TC007_Telecom,Call my brother John,John
+TC008_Telecom,Call Sarah Lee,Sarah
+TC009_Telecom,Call the nearest pizza place,pizza
+TC010_Telecom,Call my voicemail,voicemail
+TC011_Telecom,Call Alex using speakerphone,Alex
+TC012_Telecom,Call David Kim on his cell,David
+TC013_Telecom,Call the last dialed number,last
+TC014_Telecom,Call my office,office
+TC015_Telecom,Call customer support,support
+TC016_Telecom,Call Grandpa,Grandpa
+TC017_Telecom,Call roommate Kevin,Kevin
+TC018_Telecom,Call my doctor,doctor
+TC019_Telecom,Call Aunt Lisa,Lisa
+TC020_Telecom,Call taxi service,taxi
+TC021_Message,Send message to Alice saying I will be late,message
+TC022_Message,Send a text to Bob: I'm outside,text
+TC023_Message,Send message to Mom that dinner is at 7,dinner
+TC024_Message,Send a WhatsApp to John saying happy birthday,birthday
+TC025_Message,Send message to team chat: meeting at 3 PM,meeting
+TC026_Message,Send SMS to Dad saying call me back,SMS
+TC027_Message,Send a message to Sarah with a smiley face,smiley
+TC028_Message,Send message to Kevin: GG well played,GG
+TC029_Message,Send a text to roommate: rent paid,rent
+TC030_Message,Send message to Alex that I'm on my way,way
+TC031_Message,Send message to boss: working from home,home
+TC032_Message,Send group message to family: love you all,family
+TC033_Message,Send a text to doctor: confirm appointment,appointment
+TC034_Message,Send message to myself: buy milk,milk
+TC035_Message,Send a chat to David: check your email,email
+TC036_Message,Send message to Serena saying thank you,thank
+TC037_Message,Send message to support: internet down,internet
+TC038_Message,Send a quick text to Mia: here,here
+TC039_Message,Send message to club group: practice tomorrow,practice
+TC040_Message,Send message to John with just a thumbs up emoji,emoji
+TC041_Lamp,Turn on the living room light,light
+TC042_Lamp,Turn off all the lights,off
+TC043_Lamp,Dim the bedroom lamp to 30 percent,30
+TC044_Lamp,Set the kitchen lights to 75 percent,75
+TC045_Lamp,Turn on the desk lamp,desk
+TC046_Lamp,Set the living room lights to warm white,warm
+TC047_Lamp,Set the bedroom light color to blue,blue
+TC048_Lamp,Make the hallway lights brighter,brighter
+TC049_Lamp,Turn off the lamp in the office,office
+TC050_Lamp,Set the lamp brightness to maximum,maximum
+TC051_Lamp,Turn on only the bedside lamp,bedside
+TC052_Lamp,Turn off all lights in the apartment,apartment
+TC053_Lamp,Set the lights in the kitchen to cool white,cool
+TC054_Lamp,Set lamp to red,red
+TC055_Lamp,Set lamp to purple,purple
+TC056_Lamp,Turn on the porch light,porch
+TC057_Lamp,Dim living room lights to 10 percent,10
+TC058_Lamp,Turn all the lights to night mode,night
+TC059_Lamp,Set the dining room light to 50 percent,50
+TC060_Lamp,Turn off every lamp in the house,house
+TC061_Music,Play some jazz music,jazz
+TC062_Music,Play lo-fi beats,lo-fi
+TC063_Music,Play my workout playlist,workout
+TC064_Music,Play Happy by Pharrell Williams,Happy
+TC065_Music,Play chill study music,chill
+TC066_Music,Play the next song,next
+TC067_Music,Play the previous track,previous
+TC068_Music,Pause the music,pause
+TC069_Music,Resume the music,resume
+TC070_Music,Play rock music,rock
+TC071_Music,Play classical piano,piano
+TC072_Music,Play my liked songs,liked
+TC073_Music,Shuffle my playlist,shuffle
+TC074_Music,Play today's top hits,hits
+TC075_Music,Play Vietnamese pop music,Vietnamese
+TC076_Music,Play Manchester United anthem,anthem
+TC077_Music,Play calm sleep sounds,sleep
+TC078_Music,Play rain sounds,rain
+TC079_Music,Skip this song,skip
+TC080_Music,Play some random music,music
